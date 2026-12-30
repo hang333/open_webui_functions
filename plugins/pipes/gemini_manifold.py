@@ -6,8 +6,8 @@ author: suurt8ll
 author_url: https://github.com/suurt8ll
 funding_url: https://github.com/suurt8ll/open_webui_functions
 license: MIT
-version: 2.2.0+plus.6
-requirements: google-genai==3.3.0
+version: 2.2.0+plus.7
+requirements: google-genai==3.3.0, aiocache==0.12.3, xxhash
 """
 
 from __future__ import annotations
@@ -65,7 +65,7 @@ from pydantic import (
 
 # I change these only when I make a release to avoid PR merge conflicts.
 # If you are making a PR then please do not change these values.
-VERSION = '2.2.0+plus.6'
+VERSION = '2.2.0+plus.7'
 # This is the recommended version for the companion filter.
 # Older versions might still work, but backward compatibility is not guaranteed
 # during the development of this personal use plugin.

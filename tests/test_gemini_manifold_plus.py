@@ -1608,7 +1608,7 @@ def test_frontmatter_identifies_the_plus_edition():
     frontmatter = dict(line.split(': ', 1) for line in source.split('"""')[1].strip().splitlines())
     assert frontmatter['id'] == 'gemini_manifold_plus'
     assert frontmatter['version'] == gm.VERSION
-    assert frontmatter['requirements'] == 'google-genai==3.3.0'
+    assert frontmatter['requirements'] == 'google-genai==3.3.0, aiocache==0.12.3, xxhash'
     assert all(len(line) <= 120 for line in source.split('"""')[1].splitlines())
 
 
